@@ -1,0 +1,1 @@
+# Rede e tempo já são padrões do Python.
