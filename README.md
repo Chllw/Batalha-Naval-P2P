@@ -26,7 +26,7 @@ Um jogo de batalha naval multiplayer ponto a ponto (P2P) em Python usando socket
    ```
 ## Funcionalidade
 
--Conexão via broadcast UDP
--Comunicação TCP entre jogadores
--Controle de turnos e pontuação
--Tabuleiro gerado automaticamente
+- Conexão via broadcast UDP
+- Comunicação TCP entre jogadores
+- Controle de turnos e pontuação
+- Tabuleiro gerado automaticamente
