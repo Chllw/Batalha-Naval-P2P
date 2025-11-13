@@ -3,29 +3,27 @@
 Um jogo de batalha naval multiplayer ponto a ponto (P2P) em Python usando sockets UDP/TCP.
 
 ## Estrutura
-
-src/
-└── batalha_naval/
-├── main.py
-├── jogo.py
-├── jogador.py
-└── rede.py
-
-
+   ```bash
+ src/
+   └── main.py
+   ├── jogo.py
+   ├── jogador.py
+   └── rede.py
+   ```
 ## Como rodar
 
 1. Clone o projeto:
    ```bash
    git clone https://github.com/Chllw/Batalha-Naval-P2P.git
+   ```
+2. Entre no diretório:
+   ```bash
    cd Batalha-Naval-P2P
-
-2. Instale as dependências:
-    ```bash
-    pip install -r requirements.txt
-
-3. Execute o jogo:
-python -m batalha_naval.main
-
+   ```
+3. Execute o jogo no terminal:
+   ```bash
+   python -m batalha_naval.main
+   ```
 ## Funcionalidade
 
 -Conexão via broadcast UDP
